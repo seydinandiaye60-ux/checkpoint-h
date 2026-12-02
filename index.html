@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDG Nike Shopping Cart</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="#">
+                    <i class="fa-solid fa-shoe-prints"></i>
+                    CDG NIKE STORE
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMenu">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Shop</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Products</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section class="shopping-card-container">
+
+            <h1 class="mb-4">Your Shopping Cart</h1>
+
+            <!-- TOTAL PRICE -->
+            <div class="total-price">
+
+                <span>Total price :</span>
+
+                <span class="total">0 $</span>
+
+            </div>
+
+
+            <!-- PRODUCTS -->
+            <div class="list-products">
+
+
+                <!-- PRODUCT 1: NIKE SHOES -->
+                <div class="card-body">
+
+                    <div class="card" style="width: 18rem;">
+
+                        <img
+                            src="https://images.footlocker.com/is/image/FLEU/314101081504_01?hei=650&wid=650"
+                            class="card-img-top"
+                            alt="Nike Dunk Low Shoes"
+                            style="height: 220px; object-fit: contain;">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Nike Dunk Low
+                            </h5>
+
+                            <p class="card-text">
+                                Black & White Sneakers
+                            </p>
+
+                            <h4 class="unit-price">
+                                120 $
+                            </h4>
+
+                            <!-- QUANTITY -->
+                            <div>
+
+                                <i class="fas fa-plus-circle"></i>
+
+                                <span class="quantity">0</span>
+
+                                <i class="fas fa-minus-circle"></i>
+
+                            </div>
+
+                            <!-- DELETE AND LIKE -->
+                            <div>
+
+                                <i class="fas fa-trash-alt"></i>
+
+                                <i class="fas fa-heart"></i>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PRODUCT 2: NIKE SOCKS -->
+                <div class="card-body">
+
+                    <div class="card" style="width: 18rem;">
+
+                        <img
+                            src="https://static.netshoes.com.br/produtos/meia-nike-cano-alto-everyday-cushion-pacote-c-3-pares/28/HZM-0747-028/HZM-0747-028_zoom2.jpg?ims=544x"
+                            class="card-img-top"
+                            alt="Nike Crew Socks"
+                            style="height: 220px; object-fit: contain;">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Nike Crew Socks
+                            </h5>
+
+                            <p class="card-text">
+                                Everyday Comfort (3 Pack)
+                            </p>
+
+                            <h4 class="unit-price">
+                                15 $
+                            </h4>
+
+                            <!-- QUANTITY -->
+                            <div>
+
+                                <i class="fas fa-plus-circle"></i>
+
+                                <span class="quantity">0</span>
+
+                                <i class="fas fa-minus-circle"></i>
+
+                            </div>
+
+                            <!-- DELETE AND LIKE -->
+                            <div>
+
+                                <i class="fas fa-trash-alt"></i>
+
+                                <i class="fas fa-heart"></i>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PRODUCT 3: NIKE BAG -->
+                <div class="card-body">
+
+                    <div class="card" style="width: 18rem;">
+
+                        <img
+                            src="https://www.nike.ae/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw943abd2a/nk/521/4/e/e/7/9/5214ee79_2b71_4549_8c1b_24613d1bcf8d.jpg?q=100&sh=700&sm=fit&strip=false&sw=700"
+                            class="card-img-top"
+                            alt="Nike Duffel Bag"
+                            style="height: 220px; object-fit: contain;">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Nike Duffel Bag
+                            </h5>
+
+                            <p class="card-text">
+                                Black Sports Bag
+                            </p>
+
+                            <h4 class="unit-price">
+                                50 $
+                            </h4>
+
+                            <!-- QUANTITY -->
+                            <div>
+
+                                <i class="fas fa-plus-circle"></i>
+
+                                <span class="quantity">0</span>
+
+                                <i class="fas fa-minus-circle"></i>
+
+                            </div>
+
+                            <!-- DELETE AND LIKE -->
+                            <div>
+
+                                <i class="fas fa-trash-alt"></i>
+
+                                <i class="fas fa-heart"></i>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer></footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- MY JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
